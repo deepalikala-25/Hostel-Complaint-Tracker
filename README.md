@@ -2,15 +2,17 @@
 
 **A simpler way to report hostel problems and keep track of what happens next.**
 
+**Designed specifically for Graphic Era Hill University (GEHU).**
+
 ## Why I Started This Project
 
 Small hostel problems can become frustrating when students don't know whom to contact or whether their complaint has been noticed. A leaking tap, a faulty switch or a cleaning issue may require multiple follow-ups before anything gets done.
 
-I am building Hostel Complaint Tracker to bring this process into one place. The idea is simple: students should be able to report a problem without confusion, and hostel wardens should have a clearer way to manage and resolve it.
+I am building Hostel Complaint Tracker to bring this process into one place for GEHU hostel students. The idea is simple: students should be able to report a problem without confusion, and hostel wardens should have a clearer way to manage and resolve it.
 
 ## What I'm Building
 
-- **Raise a complaint:** Students can describe an issue and submit it through the application.
+- **Raise a complaint:** GEHU hostel students can describe an issue and submit it through the application.
 - **Keep track:** Every complaint will have a status — Pending, In Progress or Resolved.
 - **Manage complaints:** Wardens will be able to view complaints and update their progress.
 - **AI-assisted support:** I plan to integrate Gemini API to suggest complaint categories and priority levels, helping make complaint management more organised.
@@ -87,7 +89,7 @@ Use your own credentials. Keep `.env` private and never push it to GitHub.
 
 ## Current Progress
 
-This project is currently in its initial development stage. I am setting up the project structure and will gradually build the frontend, backend, database connection and AI-assisted features.
+This project is currently in its initial development stage. I am setting up the project structure and will gradually build the frontend, backend, database connection and AI-assisted features specifically for GEHU.
 
 ## What's Next
 
