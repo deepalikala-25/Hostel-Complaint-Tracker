@@ -2,7 +2,7 @@
 
 **A simpler way to report hostel problems and keep track of what happens next.**
 
-**Designed specifically for Graphic Era Hill University (GEHU).**
+Designed specifically for Graphic Era Hill University (GEHU).
 
 ## Why I Started This Project
 
@@ -14,8 +14,8 @@ I am building Hostel Complaint Tracker to bring this process into one place for 
 
 - **Raise a complaint:** GEHU hostel students can describe an issue and submit it through the application.
 - **Keep track:** Every complaint will have a status — Pending, In Progress or Resolved.
-- **Manage complaints:** Wardens will be able to view complaints and update their progress.
-- **AI-assisted support:** I plan to integrate Gemini API to suggest complaint categories and priority levels, helping make complaint management more organised.
+- **Manage complaints:** Wardens will be able to view student complaints and update their progress.
+- **AI-assisted support:** I plan to integrate Gemini API to suggest complaint categories and priority levels, helping wardens manage complaints more efficiently.
 
 ## Technology I'm Working With
 
@@ -72,7 +72,7 @@ npm install
 npm run dev
 ```
 
-*Note: These commands will be ready to use once the frontend and backend application files and their package configurations have been added.*
+Note: These commands will be ready to use once the frontend and backend application files and their package configurations have been added.
 
 ### Environment Variables
 
@@ -89,11 +89,11 @@ Use your own credentials. Keep `.env` private and never push it to GitHub.
 
 ## Current Progress
 
-This project is currently in its initial development stage. I am setting up the project structure and will gradually build the frontend, backend, database connection and AI-assisted features specifically for GEHU.
+The project idea, core features, technology stack and GEHU-specific scope have been defined. The initial project structure, GitHub repository and frontend deployment have been set up. Development of the complaint management features and backend integration is ongoing.
 
 ## What's Next
 
-1. Build the complaint submission interface.
+1. Build and improve the complaint submission interface.
 2. Create backend APIs for managing complaints.
 3. Connect MongoDB.
 4. Add student and warden authentication.
@@ -101,4 +101,4 @@ This project is currently in its initial development stage. I am setting up the 
 
 ---
 
-*Built as part of the TBI-GEU Winter Internship Program 2026 — AI-Assisted Full Stack Web Development.*
+Built as part of the TBI-GEU Winter Internship Program 2026 — AI-Assisted Full Stack Web Development.
